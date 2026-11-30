@@ -9,6 +9,10 @@ const buttonVariants = cva(
   {
     variants: {
       variant: {
+        role: "bg-transparent text-muted-foreground hover:bg-card",
+        roleActive: "bg-card text-primary shadow-sm",
+        harvest: "bg-gold text-foreground hover:bg-gold/90 shadow-sm",
+        action: "relative h-auto items-start justify-start flex-col gap-4 whitespace-normal border border-border bg-card p-5 text-foreground shadow-sm hover:border-primary/40 hover:bg-secondary/40",
         default: "bg-primary text-primary-foreground shadow hover:bg-primary/90",
         destructive: "bg-destructive text-destructive-foreground shadow-sm hover:bg-destructive/90",
         outline:

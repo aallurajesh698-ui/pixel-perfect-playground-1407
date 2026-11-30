@@ -28,3 +28,9 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+- Keep hackathon data and preferences in browser localStorage, read after mount; the explicitly offline demo needs no backend or secrets.
+- Share pure marketplace rules in the feature model and render role workspaces within the index application; all roles must use the same connected data.
+- Keep live speech and synthesis inside event handlers with simulation/manual fallbacks; browser voice APIs are unavailable during SSR.
+- The Docker-only Vite entry renders the same application as a static client build served by Nginx; preserve TanStack Start for Lovable hosting.
